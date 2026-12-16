@@ -1,85 +1,112 @@
-# retro-notebook
+# RetroNotebook
 
-Ein modernes, retro-inspiriertes Desktop-Notebook für Code, Mathematik, Logik und Minigames.
+Ein modernes, retro-inspiriertes Desktop-Notebook für Code, Mathematik,
+Logik und Minigames — mit CRT-Look, Scanlines und Glow.
 
-> **Aktuelle Version: v1.4.0**
+> **Aktuelle Version: v1.4.0** · Änderungen in [CHANGELOG.md](CHANGELOG.md)
 
 ## Features
-- Hochwertige Retro-Optik (CRT-Look, Scanlines, Glow, animierte Pixel, Retro-Icons)
-- Zellen für Code (eigener Interpreter), Markdown **und Tests**
-- Eigener Interpreter für mathematische Ausdrücke, Variablen, Listen, Strings, Funktionen, Bedingungen, Schleifen
-- **Test-Zellen** mit Assertion-Befehlen (`ASSERT`, `ASSERT_EQ`, `ASSERT_APPROX`) und farbcodiertem Ergebnis
-- **Test-Runner-Panel** – alle Test-Zellen auf einmal ausführen, mit Gesamt-/Bestanden-/Fehlgeschlagen-Übersicht
-- **Interaktiver Debugger** – Schritt-für-Schritt-Ausführung, Breakpoints, Variable Inspector
-- **Versionsverlauf & Wiederherstellung** – automatische Snapshots bei jedem Speichern; 🕑 History-Dialog zeigt alle Snapshots mit Diff-Vorschau und ermöglicht Ein-Klick-Wiederherstellung (reversibel)
-- Grafikbefehle: Punkte, Linien, Kreise (z.B. zum Plotten von Daten)
-- Soundeffekte beim Ausführen und Starten
-- Notebook speichern und laden (JSON, gespeichert in `~/retro-notebook-notebooks/`)
-- Fehlerabfang und Endlosschleifen-Schutz
-- Minigames: **CodeGrid** (Logikpuzzle, mehrere Spielmodi, Daily Challenge, XP, Highscore, Achievements, Seed-System), **Bit Factory** (Survival Builder)
-- Fortschrittssystem: XP, Highscore, Achievements, Daily Challenge
-- Animierte, atmosphärische Startseite und Menüs im Retro-Stil
-- About-Fenster im Retro-Stil
-- Drag & Drop für Zellen
-- Mac-kompatibel: Ressourcen-Handling für App-Bundle vorbereitet
-- Beispiel-Workflow im Ordner `docs/notebooks/`
+
+**Notebook & Sprache**
+
+- Zellen für Code (eigener Interpreter), Markdown und Tests, per Drag & Drop sortierbar
+- Eigener Interpreter für mathematische Ausdrücke, Variablen, Listen, Strings,
+  Funktionen, Bedingungen und Schleifen
+- Grafikbefehle (Punkte, Linien, Kreise, z. B. zum Plotten von Daten)
+- Fehlerabfang und Endlosschleifen-Schutz (max. 1000 WHILE-Durchläufe)
+- Notebooks speichern und laden (JSON, in `~/retro-notebook-notebooks/`)
+- Soundeffekte beim Ausführen und Starten, animierte Retro-Startseite und -Menüs
+
+**Tests & Debugger**
+
+- Test-Zellen mit Assertion-Befehlen (`ASSERT`, `ASSERT_EQ`, `ASSERT_APPROX`)
+  und farbcodiertem Ergebnis
+- Test-Runner-Panel: alle Test-Zellen auf einmal ausführen, mit
+  Gesamt-/Bestanden-/Fehlgeschlagen-Übersicht
+- Interaktiver Debugger: Schritt-für-Schritt-Ausführung, Breakpoints,
+  Variable Inspector
+
+**Versionsverlauf**
+
+- Automatische Snapshots bei jedem Speichern (max. 20 pro Notebook)
+- History-Dialog mit Diff-Vorschau und Ein-Klick-Wiederherstellung (reversibel)
+
+**Minigames**
+
+- **CodeGrid** — Logikpuzzle mit mehreren Spielmodi, Daily Challenge, XP,
+  Highscore, Achievements und Seed-System
+- **Bit Factory** — Survival Builder
+- Fortschrittssystem mit XP, Highscore, Achievements und Daily Challenge
 
 ## Installation & Start
-1. Python 3.10+ installieren
-2. Abhängigkeiten installieren:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Starten:
-   ```bash
-   python run.py
-   ```
+
+Voraussetzung: Python 3.10+.
+
+```bash
+git clone https://github.com/Sharkofwitch/RetroNotebook.git
+cd RetroNotebook
+pip install -r requirements.txt
+python run.py
+```
+
+Beispiel-Notebooks liegen im Ordner [`notebooks/`](notebooks/).
 
 ### Als macOS-App (Bundle)
-- Die App ist vorbereitet für PyInstaller, py2app oder Briefcase.
-- Alle Ressourcen werden über `resource_path` geladen (funktioniert im Bundle und im Dev-Modus).
-- Für ein App-Bundle: Siehe Beispiel-Specfile oder py2app-Setup (nicht im Repo enthalten).
+
+Die App ist für PyInstaller, py2app oder Briefcase vorbereitet; alle
+Ressourcen werden über `resource_path` geladen (funktioniert im Bundle und
+im Dev-Modus). Im Repo liegen dafür `RetroNotebook.spec`, `build_py2app.sh`
+und [README_PACKAGING.md](README_PACKAGING.md).
 
 ## Sprache & Beispiele
-- Variablen und Listen:
-  ```
-  LET x = 5
-  LET arr = [10, 20, 30]
-  LET arr[1] = 42
-  PRINT arr[1]
-  ```
-- Schleifen und Bedingungen:
-  ```
-  LET i = 0
-  WHILE i < 5 DO
-      PRINT i
-      LET i = i + 1
-  ENDWHILE
-  IF x > 3 THEN
-      PRINT "x ist groß"
-  ELSE
-      PRINT "x ist klein"
-  ENDIF
-  ```
-- Grafikbefehle (alle in einem Block werden gemeinsam angezeigt):
-  ```
-  LET arr = [20, 34, 29, 40, 32]
-  LET i = 0
-  WHILE i < len(arr) - 1 DO
-      LET x1 = i * 20
-      LET y1 = arr[i]
-      LET x2 = (i + 1) * 20
-      LET y2 = arr[i + 1]
-      LINE x1, y1, x2, y2
-      LET i = i + 1
-  ENDWHILE
-  ```
-- Eingebaute Funktionen: `len`, `str`, `int`, `float`, `list`, `ord`, `chr`, `sqrt`, `sin`, `cos`, `tan`, `log`, `exp`
-- Minigames: Im Hauptmenü auswählbar, Fortschritt wird gespeichert.
+
+Variablen und Listen:
+
+```
+LET x = 5
+LET arr = [10, 20, 30]
+LET arr[1] = 42
+PRINT arr[1]
+```
+
+Schleifen und Bedingungen:
+
+```
+LET i = 0
+WHILE i < 5 DO
+    PRINT i
+    LET i = i + 1
+ENDWHILE
+IF x > 3 THEN
+    PRINT "x ist groß"
+ELSE
+    PRINT "x ist klein"
+ENDIF
+```
+
+Grafikbefehle (alle in einem Block werden gemeinsam angezeigt):
+
+```
+LET arr = [20, 34, 29, 40, 32]
+LET i = 0
+WHILE i < len(arr) - 1 DO
+    LET x1 = i * 20
+    LET y1 = arr[i]
+    LET x2 = (i + 1) * 20
+    LET y2 = arr[i + 1]
+    LINE x1, y1, x2, y2
+    LET i = i + 1
+ENDWHILE
+```
+
+Eingebaute Funktionen: `len`, `str`, `int`, `float`, `list`, `ord`, `chr`,
+`sqrt`, `sin`, `cos`, `tan`, `log`, `exp`.
+
+Minigames sind im Hauptmenü auswählbar; der Fortschritt wird gespeichert.
 
 ## Test-Zellen & Assertions
 
-Wähle den Zellentyp **Test** aus, um Assertions in eine Zelle zu schreiben:
+Wähle den Zellentyp **Test**, um Assertions in eine Zelle zu schreiben:
 
 ```
 # Variablen setzen, dann testen
@@ -89,61 +116,59 @@ ASSERT_EQ x, 4
 ASSERT_APPROX 3.14159, pi, 0.001
 ```
 
-Unterstützte Assertion-Befehle:
-
 | Befehl | Beschreibung |
-|--------|-------------|
+| --- | --- |
 | `ASSERT expr` | Besteht, wenn `expr` truthy ist |
 | `ASSERT_EQ a, b` | Besteht, wenn `a == b` |
-| `ASSERT_APPROX a, b [, tol]` | Besteht, wenn `|a - b| ≤ tol` (Standard: `1e-6`) |
+| `ASSERT_APPROX a, b [, tol]` | Besteht, wenn `\|a - b\| ≤ tol` (Standard: `1e-6`) |
 
-- Drücke **Run Tests** in einer Test-Zelle, um nur diese Zelle zu testen.
-- Drücke **▶  Run Tests** in der Hauptleiste, um alle Test-Zellen auf einmal auszuführen.
-- Das Test-Runner-Panel zeigt Gesamt-/Bestanden-/Fehlgeschlagen-Übersicht sowie Details pro Zelle.
-- Durch Doppelklick auf ein Ergebnis springt der Fokus zur zugehörigen Zelle.
-- Optional: Testergebnisse als JSON-Bericht speichern.
-- Testergebnisse werden **nicht** automatisch im Notebook gespeichert.
+- **Run Tests** in einer Test-Zelle testet nur diese Zelle; **▶ Run Tests**
+  in der Hauptleiste führt alle Test-Zellen auf einmal aus.
+- Das Test-Runner-Panel zeigt die Gesamt-/Bestanden-/Fehlgeschlagen-Übersicht
+  sowie Details pro Zelle; Doppelklick auf ein Ergebnis springt zur Zelle.
+- Optional lassen sich Testergebnisse als JSON-Bericht speichern; sie werden
+  **nicht** automatisch im Notebook gespeichert.
+- Test-Zellen laufen in einer eigenen, isolierten Interpreter-Instanz.
 
 ## Interaktiver Debugger
 
-Klicke **Debug** in einer Code-Zelle, um den Schritt-für-Schritt-Debugger zu öffnen:
-- Zeilenweise Ausführung
-- Variable Inspector nach jedem Schritt
+**Debug** in einer Code-Zelle öffnet den Schritt-für-Schritt-Debugger:
+
+- Zeilenweise Ausführung mit Variable Inspector nach jedem Schritt
 - Breakpoints per Klick auf eine Zeile setzen/entfernen
-- "Continue" führt bis zum nächsten Breakpoint aus
+- „Continue" führt bis zum nächsten Breakpoint aus
 - Session jederzeit neu starten
 
 ## Versionsverlauf & Wiederherstellung
 
-Klicke **🕑 History** in der Werkzeugleiste, um den Versionsverlauf des aktuellen Notebooks zu öffnen:
+**🕑 History** in der Werkzeugleiste öffnet den Versionsverlauf des
+aktuellen Notebooks:
 
 - Jeder manuelle Speichervorgang erstellt automatisch einen Snapshot.
-- Der History-Dialog zeigt alle Snapshots (neueste zuerst) mit Zeitstempel, Grund und Zellanzahl.
-- Die Vorschau zeigt den Inhalt jeder Zelle im ausgewählten Snapshot (farbkodiert nach Typ).
-- Die Diff-Leiste zeigt, was sich vom Snapshot zum aktuellen Stand geändert hat.
-- **Wiederherstellen** erstellt zunächst einen „Pre-restore"-Snapshot, sodass jede Wiederherstellung umkehrbar ist.
-- Snapshots werden lokal in `~/retro-notebook-notebooks/.history/` gespeichert und überleben Neustarts.
-- Maximal 20 Snapshots pro Notebook werden aufbewahrt (älteste werden automatisch gelöscht).
+- Der Dialog zeigt alle Snapshots (neueste zuerst) mit Zeitstempel, Grund
+  und Zellanzahl; die Vorschau zeigt den Inhalt jeder Zelle farbkodiert
+  nach Typ, die Diff-Leiste die Änderungen zum aktuellen Stand.
+- **Wiederherstellen** erstellt zunächst einen „Pre-restore"-Snapshot,
+  sodass jede Wiederherstellung umkehrbar ist.
+- Snapshots liegen lokal in `~/retro-notebook-notebooks/.history/` und
+  überleben Neustarts; maximal 20 pro Notebook (älteste werden gelöscht).
 
 ## Hinweise
+
 - Alle Grafikbefehle in einer Codezelle werden als ein Bild angezeigt.
 - WHILE/ENDWHILE, FOR/NEXT und IF/ELSE/ENDIF unterstützen Blöcke.
 - Fehler in Schleifen oder Grafikbefehlen brechen die Ausführung ab.
-- Maximal 1000 WHILE-Durchläufe (Schutz vor Endlosschleifen).
 - Ressourcen werden immer über `resource_path` geladen (auch im App-Bundle).
-- Test-Zellen werden in einer eigenen, isolierten Interpreter-Instanz ausgeführt.
-- Notebooks werden in `~/retro-notebook-notebooks/` gespeichert.
 
-## To-Do / Ideen
+## Ideen / To-do
+
 - Export als HTML/PDF
 - Undo/Redo für einzelne Zell-Edits
 - Farbschema-Auswahl (verschiedene Retro-Themes)
 - Weitere Minigames und Easter Eggs
 - Bessere macOS-Integration (Dock-Icon, Info.plist, App-Icon)
 
----
+## Lizenz
 
-(c) 2025-2026 by Jakob Szarkowicz & Contributors  
-MIT License, siehe LICENSE  
-Siehe [CHANGELOG.md](CHANGELOG.md) für eine vollständige Änderungshistorie.
-
+MIT — siehe [LICENSE](LICENSE).
+© 2025–2026 Jakob Szarkowicz & Contributors.
