@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118" role="img" aria-label="Sprache &amp; Beispiele"><title>Sprache &amp; Beispiele</title><style>
+.rise{opacity:0;transform:translateY(26px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:translateY(0)}}
+.rot{opacity:0;animation:rot 12s ease-in-out infinite}
+.rot1{opacity:1}
+.rot2{animation-delay:4s}.rot3{animation-delay:8s}
+@keyframes rot{0%{opacity:1;transform:translateY(0)}28%{opacity:1;transform:translateY(0)}
+33%{opacity:0;transform:translateY(-8px)}95%{opacity:0;transform:translateY(8px)}
+100%{opacity:1;transform:translateY(0)}}
+.sheen{animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%{transform:translateX(-520px) skewX(-14deg)}55%,100%{transform:translateX(1420px) skewX(-14deg)}}
+.rule{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:rule 1.3s .35s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rule{to{transform:scaleX(1)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+.arrow{animation:arrow 2.6s ease-in-out infinite}
+@keyframes arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+.fade{opacity:0;animation:fade 1.1s .25s ease forwards}
+@keyframes fade{to{opacity:1}}
+</style>
+<rect x="1" y="1" width="1198" height="116" rx="14" fill="#fbf8f1" stroke="#d8cfbe"/>
+<text x="1128" y="104" text-anchor="end" style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:96px;fill:#a97b2f" opacity="0.10">03</text>
+<text class="fade" x="44" y="70" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:16px;letter-spacing:2px;fill:#a97b2f">03 ·</text>
+<text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:0ms" x="118.0" y="72">S</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:55ms" x="141.5" y="72">p</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:110ms" x="165.0" y="72">r</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:165ms" x="181.0" y="72">a</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:220ms" x="202.0" y="72">c</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:275ms" x="220.5" y="72">h</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:330ms" x="244.0" y="72">e</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:440ms" x="276.8" y="72">&amp;</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:550ms" x="321.3" y="72">B</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:605ms" x="348.2" y="72">e</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:660ms" x="369.2" y="72">i</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:715ms" x="380.9" y="72">s</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:770ms" x="398.6" y="72">p</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:825ms" x="422.1" y="72">i</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:880ms" x="433.8" y="72">e</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:935ms" x="454.8" y="72">l</text><text class="rise" style="font-family:Georgia,'Times New Roman',serif;font-size:42px;fill:#1b1813;animation-delay:990ms" x="466.6" y="72">e</text>
+<rect class="rule" x="120" y="90" width="370" height="2" fill="#a97b2f"/>
+<rect x="1024" y="34" width="86" height="52" rx="8" fill="#1b1813" stroke="#d8cfbe"/><text x="1038" y="58" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:14px;fill:#7ee787">&gt;_</text><rect class="blink" x="1066" y="64" width="8" height="13" fill="#7ee787"/><rect x="1026" y="40" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="46" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="52" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="58" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="64" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="70" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="76" width="82" height="1.6" fill="#000" opacity="0.3"/><rect x="1026" y="82" width="82" height="1.6" fill="#000" opacity="0.3"/></svg>

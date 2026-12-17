@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-label="Tech stack: PYTHON 3.10+, EIGENER INTERPRETER, JSON-NOTEBOOKS, ASSERTIONS, DEBUGGER, MINIGAMES"><title>Tech stack: PYTHON 3.10+, EIGENER INTERPRETER, JSON-NOTEBOOKS, ASSERTIONS, DEBUGGER, MINIGAMES</title><style>
+.rise{opacity:0;transform:translateY(26px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:translateY(0)}}
+.rot{opacity:0;animation:rot 12s ease-in-out infinite}
+.rot1{opacity:1}
+.rot2{animation-delay:4s}.rot3{animation-delay:8s}
+@keyframes rot{0%{opacity:1;transform:translateY(0)}28%{opacity:1;transform:translateY(0)}
+33%{opacity:0;transform:translateY(-8px)}95%{opacity:0;transform:translateY(8px)}
+100%{opacity:1;transform:translateY(0)}}
+.sheen{animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%{transform:translateX(-520px) skewX(-14deg)}55%,100%{transform:translateX(1420px) skewX(-14deg)}}
+.rule{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:rule 1.3s .35s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rule{to{transform:scaleX(1)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+.arrow{animation:arrow 2.6s ease-in-out infinite}
+@keyframes arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+.fade{opacity:0;animation:fade 1.1s .25s ease forwards}
+@keyframes fade{to{opacity:1}}
+</style>
+<rect x="1" y="1" width="1198" height="90" rx="14" fill="#f7f3ec" stroke="#d8cfbe"/>
+<rect x="44" y="28" width="153" height="42" rx="21" fill="#fbf8f1" stroke="#d8cfbe"/><circle cx="66" cy="49" r="3.5" fill="#a97b2f"/><text x="80" y="55" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:15px;letter-spacing:1px;fill:#1b1813">PYTHON 3.10+</text><rect x="210.8" y="28" width="219" height="42" rx="21" fill="#fbf8f1" stroke="#d8cfbe"/><circle cx="232.8" cy="49" r="3.5" fill="#a97b2f"/><text x="246.8" y="55" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:15px;letter-spacing:1px;fill:#1b1813">EIGENER INTERPRETER</text><rect x="443.4" y="28" width="172" height="42" rx="21" fill="#fbf8f1" stroke="#d8cfbe"/><circle cx="465.4" cy="49" r="3.5" fill="#a97b2f"/><text x="479.4" y="55" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:15px;letter-spacing:1px;fill:#1b1813">JSON-NOTEBOOKS</text><rect x="629.0" y="28" width="134" height="42" rx="21" fill="#fbf8f1" stroke="#d8cfbe"/><circle cx="651.0" cy="49" r="3.5" fill="#a97b2f"/><text x="665.0" y="55" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:15px;letter-spacing:1px;fill:#1b1813">ASSERTIONS</text><rect x="777.0" y="28" width="115" height="42" rx="21" fill="#fbf8f1" stroke="#d8cfbe"/><circle cx="799.0" cy="49" r="3.5" fill="#a97b2f"/><text x="813.0" y="55" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:15px;letter-spacing:1px;fill:#1b1813">DEBUGGER</text><rect x="906.2" y="28" width="125" height="42" rx="21" fill="#fbf8f1" stroke="#d8cfbe"/><circle cx="928.2" cy="49" r="3.5" fill="#a97b2f"/><text x="942.2" y="55" style="font-family:'SF Mono',Menlo,Consolas,monospace;font-size:15px;letter-spacing:1px;fill:#1b1813">MINIGAMES</text></svg>
