@@ -1,11 +1,15 @@
-# RetroNotebook
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-v2-dark.svg"><img src="assets/readme/hero-v2-light.svg" width="100%" alt="RetroNotebook — retro-inspiriertes Desktop-Notebook mit CRT-Look"></picture>
+
+<p align="center"><sub>v1.4.0 · [CHANGELOG.md](CHANGELOG.md) · [Beispiel-Notebooks](notebooks/) · [Packaging](README_PACKAGING.md) · [MIT-Lizenz](LICENSE)</sub></p>
 
 Ein modernes, retro-inspiriertes Desktop-Notebook für Code, Mathematik,
 Logik und Minigames — mit CRT-Look, Scanlines und Glow.
 
 > **Aktuelle Version: v1.4.0** · Änderungen in [CHANGELOG.md](CHANGELOG.md)
 
-## Features
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg"><img src="assets/readme/divider-v2-light.svg" width="100%" alt="Divider"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-01-features-v2-dark.svg"><img src="assets/readme/section-01-features-v2-light.svg" width="100%" alt="01 · Features"></picture>
 
 **Notebook & Sprache**
 
@@ -38,7 +42,9 @@ Logik und Minigames — mit CRT-Look, Scanlines und Glow.
 - **Bit Factory** — Survival Builder
 - Fortschrittssystem mit XP, Highscore, Achievements und Daily Challenge
 
-## Installation & Start
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg"><img src="assets/readme/divider-v2-light.svg" width="100%" alt="Divider"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-02-installation-und-start-v2-dark.svg"><img src="assets/readme/section-02-installation-und-start-v2-light.svg" width="100%" alt="02 · Installation & Start"></picture>
 
 Voraussetzung: Python 3.10+.
 
@@ -58,7 +64,11 @@ Ressourcen werden über `resource_path` geladen (funktioniert im Bundle und
 im Dev-Modus). Im Repo liegen dafür `RetroNotebook.spec`, `build_py2app.sh`
 und [README_PACKAGING.md](README_PACKAGING.md).
 
-## Sprache & Beispiele
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/stack-v2-dark.svg"><img src="assets/readme/stack-v2-light.svg" width="100%" alt="Tech stack"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg"><img src="assets/readme/divider-v2-light.svg" width="100%" alt="Divider"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-03-sprache-und-beispiele-v2-dark.svg"><img src="assets/readme/section-03-sprache-und-beispiele-v2-light.svg" width="100%" alt="03 · Sprache & Beispiele"></picture>
 
 Variablen und Listen:
 
@@ -104,7 +114,11 @@ Eingebaute Funktionen: `len`, `str`, `int`, `float`, `list`, `ord`, `chr`,
 
 Minigames sind im Hauptmenü auswählbar; der Fortschritt wird gespeichert.
 
-## Test-Zellen & Assertions
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg"><img src="assets/readme/divider-v2-light.svg" width="100%" alt="Divider"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-04-tests-und-debugger-v2-dark.svg"><img src="assets/readme/section-04-tests-und-debugger-v2-light.svg" width="100%" alt="04 · Tests & Debugger"></picture>
+
+**Test-Zellen & Assertions**
 
 Wähle den Zellentyp **Test**, um Assertions in eine Zelle zu schreiben:
 
@@ -130,7 +144,7 @@ ASSERT_APPROX 3.14159, pi, 0.001
   **nicht** automatisch im Notebook gespeichert.
 - Test-Zellen laufen in einer eigenen, isolierten Interpreter-Instanz.
 
-## Interaktiver Debugger
+**Interaktiver Debugger**
 
 **Debug** in einer Code-Zelle öffnet den Schritt-für-Schritt-Debugger:
 
@@ -139,7 +153,9 @@ ASSERT_APPROX 3.14159, pi, 0.001
 - „Continue" führt bis zum nächsten Breakpoint aus
 - Session jederzeit neu starten
 
-## Versionsverlauf & Wiederherstellung
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg"><img src="assets/readme/divider-v2-light.svg" width="100%" alt="Divider"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-05-versionsverlauf-und-wiederherstellung-v2-dark.svg"><img src="assets/readme/section-05-versionsverlauf-und-wiederherstellung-v2-light.svg" width="100%" alt="05 · Versionsverlauf & Wiederherstellung"></picture>
 
 **🕑 History** in der Werkzeugleiste öffnet den Versionsverlauf des
 aktuellen Notebooks:
@@ -153,14 +169,16 @@ aktuellen Notebooks:
 - Snapshots liegen lokal in `~/retro-notebook-notebooks/.history/` und
   überleben Neustarts; maximal 20 pro Notebook (älteste werden gelöscht).
 
-## Hinweise
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg"><img src="assets/readme/divider-v2-light.svg" width="100%" alt="Divider"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/section-06-hinweise-ideen-und-lizenz-v2-dark.svg"><img src="assets/readme/section-06-hinweise-ideen-und-lizenz-v2-light.svg" width="100%" alt="06 · Hinweise, Ideen & Lizenz"></picture>
 
 - Alle Grafikbefehle in einer Codezelle werden als ein Bild angezeigt.
 - WHILE/ENDWHILE, FOR/NEXT und IF/ELSE/ENDIF unterstützen Blöcke.
 - Fehler in Schleifen oder Grafikbefehlen brechen die Ausführung ab.
 - Ressourcen werden immer über `resource_path` geladen (auch im App-Bundle).
 
-## Ideen / To-do
+**Ideen / To-do**
 
 - Export als HTML/PDF
 - Undo/Redo für einzelne Zell-Edits
@@ -168,7 +186,9 @@ aktuellen Notebooks:
 - Weitere Minigames und Easter Eggs
 - Bessere macOS-Integration (Dock-Icon, Info.plist, App-Icon)
 
-## Lizenz
+**Lizenz**
 
 MIT — siehe [LICENSE](LICENSE).
 © 2025–2026 Jakob Szarkowicz & Contributors.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-v2-dark.svg"><img src="assets/readme/footer-v2-light.svg" width="100%" alt="RETRONOTEBOOK · v1.4.0 · MIT"></picture>
